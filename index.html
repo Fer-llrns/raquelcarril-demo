@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Clínica del Pie Raquel Carril · Podología en Tapia de Casariego</title>
 <meta name="description" content="Pasos ligeros, desde primera hora. De lunes a viernes, desde las 7:30.">
+<meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#FAF8F4">
 <meta name="format-detection" content="telephone=no">
 <link rel="canonical" href="https://fer-llrns.github.io/raquelcarril-demo/">
@@ -81,11 +82,11 @@ h2 span{display:block}
 .sol i::before{content:"";position:absolute;inset:-85%;border-radius:50%;background:radial-gradient(circle,rgba(255,226,176,.62) 0,rgba(250,208,146,.24) 40%,rgba(250,208,146,0) 70%);z-index:-1}
 .tit{position:absolute;left:var(--m);right:var(--m);bottom:calc(100% - var(--hz))}
 .tit .tag{margin-bottom:16px}
-h1{--f:min(calc((100vw - 2*var(--m))/2.86),calc((var(--H)*var(--hzn) - var(--aire,166px))/1.72));letter-spacing:-.045em}
+h1{--f:min(calc((100vw - 2*var(--m))/2.86),calc((var(--H)*var(--hzn) - var(--aire,186px))/1.72));letter-spacing:-.045em}
 h1 span{display:block}
 h1 .a{font-size:var(--f);line-height:.84;margin-left:-.04em}
 h1 .a em{display:block;color:var(--azulcursiva);margin-left:.02em}
-h1 .b{font-size:min(calc((100vw - 2*var(--m))/7.05),64px);line-height:1;letter-spacing:-.03em;margin:.26em 0 -.13em -.02em;white-space:nowrap}
+h1 .b{font-size:min(calc((100vw - 2*var(--m))/7.05),64px);line-height:1;letter-spacing:-.03em;margin:.26em 0 .24em -.02em;white-space:nowrap}
 .mar{clip-path:inset(var(--hz) 0 0 0);-webkit-mask-image:linear-gradient(#000 0 0);pointer-events:none}
 .mar .m{position:absolute;inset:0;transform-origin:50% var(--hz);-webkit-mask-image:linear-gradient(transparent var(--hz),rgba(0,0,0,.62) var(--hz),#000 calc(var(--hz) + 5%));mask-image:linear-gradient(transparent var(--hz),rgba(0,0,0,.62) var(--hz),#000 calc(var(--hz) + 5%))}
 .brillo{position:absolute;right:9%;top:var(--hz);width:clamp(128px,37vw,190px);height:24%;background:linear-gradient(rgba(255,228,180,.85),rgba(255,228,180,0));-webkit-mask-image:repeating-linear-gradient(#000 0 2px,transparent 2px 7px),radial-gradient(50% 100% at 50% 0,#000,transparent);-webkit-mask-composite:source-in;mask-image:repeating-linear-gradient(#000 0 2px,transparent 2px 7px),radial-gradient(50% 100% at 50% 0,#000,transparent);mask-composite:intersect;opacity:.7}
@@ -124,9 +125,9 @@ h1 .b{font-size:min(calc((100vw - 2*var(--m))/7.05),64px);line-height:1;letter-s
 .rev h2{margin:14px 0 0 -.04em}
 .voces{display:grid;gap:88px;margin-top:64px}
 .voz blockquote{font:italic 500 clamp(37px,10.2vw,58px)/1.04 var(--serif);letter-spacing:-.025em;white-space:pre-wrap}
+.voz.top blockquote{text-wrap:balance}
 .voz figcaption{display:flex;align-items:center;gap:14px;margin-top:24px;font-size:15px;font-weight:500;overflow-wrap:anywhere}
 .voz figcaption::before{content:"";flex:none;width:34px;height:1px;background:currentColor}
-.voz.bel blockquote{font-style:normal;font-size:clamp(25px,6.6vw,30px);line-height:1.22;letter-spacing:-.012em}
 
 /* ---------- IV. visítanos: el recorrido del sol entre 7:30 y 14:00 ---------- */
 .vis{position:relative;background:var(--profundo);color:var(--nacar);padding:104px 0 72px;overflow:hidden}
@@ -166,6 +167,7 @@ h1 .b{font-size:min(calc((100vw - 2*var(--m))/7.05),64px);line-height:1;letter-s
 
 .pie{background:var(--profundo);color:var(--nacar);font-size:15px;padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}
 .pie .wrap>div{border-top:1px solid rgba(205,191,168,.35);padding:26px 0 24px;display:grid;gap:4px}
+.pie .demo{font-size:12.5px;color:#C3CDD3}
 .pie a{display:inline-flex;align-items:center;min-height:48px;font-size:13px;color:#C3CDD3}
 
 .fijo{position:fixed;z-index:15;left:14px;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));display:flex;overflow:hidden;border-radius:14px;background:var(--profundo);color:var(--nacar);box-shadow:0 0 0 1px rgba(250,248,244,.16),0 10px 30px -10px rgba(18,30,38,.5);transition:transform .5s var(--suave),opacity .35s,visibility 0s}
@@ -185,6 +187,7 @@ h1 .b{font-size:min(calc((100vw - 2*var(--m))/7.05),64px);line-height:1;letter-s
 .js-ready .row.act a,.js-ready .row:focus-within a{opacity:1;transform:none;pointer-events:auto}
 .js-ready .row.act .d,.js-ready .row:focus-within .d{opacity:0;transform:translateY(-8px)}
 @media (max-width:899px){
+  .js-ready .row .z{margin-top:12px}
   .js-ready .row::before{content:"→";position:absolute;right:2px;top:22px;font-size:20px;line-height:1.3;color:var(--azulcursiva);transition:opacity .3s,transform .4s var(--suave)}
   .js-ready .row.act::before{opacity:0;transform:translateX(8px)}
 }
@@ -192,7 +195,7 @@ h1 .b{font-size:min(calc((100vw - 2*var(--m))/7.05),64px);line-height:1;letter-s
 /* portada apaisada: titular en dos líneas, a todo lo ancho */
 @media (min-aspect-ratio:1/1){
   :root{--hz:60%;--hzn:.6}
-  .tit{--w:min(calc(100vw - 2*var(--m)),calc((var(--H)*.6 - 140px)*2.95))}
+  .tit{--w:min(calc(100vw - 2*var(--m)),calc((var(--H)*.6 - 142px)*2.6))}
   h1 .a{font-size:calc(var(--w)/5);line-height:.86}
   h1 .a em{display:inline;margin:0}
   h1 .b{font-size:calc(var(--w)/7.15);margin-top:.08em}
@@ -201,7 +204,7 @@ h1 .b{font-size:min(calc((100vw - 2*var(--m))/7.05),64px);line-height:1;letter-s
 }
 @media (min-aspect-ratio:1/1) and (max-height:519px){:root{--H:600px}}
 @media (min-width:600px){
-  :root{--m:40px;--aire:206px}
+  :root{--m:40px;--aire:232px}
   .tit .tag{margin-bottom:14px}
   .acts .btn--n{flex:0 0 auto;padding:0 26px}
   .gr{grid-template-columns:1fr 1fr}
@@ -232,9 +235,8 @@ h1 .b{font-size:min(calc((100vw - 2*var(--m))/7.05),64px);line-height:1;letter-s
   .voz blockquote{font-size:clamp(42px,4.3vw,68px)}
   .top{grid-column:1/3}
   .top blockquote{font-size:clamp(58px,6.2vw,96px);line-height:1}
-  .bel{grid-area:2/1/4/2}
-  .voz.bel blockquote{font-size:clamp(25px,2.15vw,33px)}
-  .gal{align-self:end}
+  .fer{grid-column:1/3}
+  .fer blockquote{max-width:19em}
   .vis{padding:170px 0 96px}
   .vis h2{font-size:min(10.6vw,176px)}
   .arco{max-width:1100px;margin:60px auto 0}
@@ -288,7 +290,7 @@ h1 .b{font-size:min(calc((100vw - 2*var(--m))/7.05),64px);line-height:1;letter-s
 @keyframes aclara{from{opacity:.94}to{opacity:0}}
 @keyframes sale{from{transform:translateY(110%)}to{transform:none}}
 @keyframes luz{from{opacity:0}to{opacity:.7}}
-@keyframes emerge{from{transform:translateY(calc(var(--H)*.5))}to{transform:none}}
+@keyframes emerge{from{opacity:0;transform:translateY(-22px)}to{opacity:1;transform:none}}
 @keyframes dibuja{from{transform:scaleX(0)}to{transform:none}}
 @keyframes llega{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @keyframes oleaje{from{transform:none}to{transform:scale(1.045)}}
@@ -346,8 +348,8 @@ h1 .b{font-size:min(calc((100vw - 2*var(--m))/7.05),64px);line-height:1;letter-s
   <div class="hoja"><div class="wrap">
     <ul id="lista">
       <li class="row"><span class="n" aria-hidden="true">i</span><h3>Quiropodia</h3><div class="z"><p class="d">El cuidado completo de tus pies.</p><a href="https://wa.me/34673785523?text=Hola%2C%20quer%C3%ADa%20pedir%20cita%20para%20quiropodia" target="_blank" rel="noopener" aria-label="Preguntar por quiropodia en WhatsApp">Preguntar<span aria-hidden="true">→</span></a></div></li>
-      <li class="row"><span class="n" aria-hidden="true">ii</span><h3>Uñas encarnadas</h3><div class="z"><p class="d">Alivio para que vuelvas a calzarte sin dolor.</p><a href="https://wa.me/34673785523?text=Hola%2C%20quer%C3%ADa%20pedir%20cita%20para%20u%C3%B1as%20encarnadas" target="_blank" rel="noopener" aria-label="Preguntar por uñas encarnadas en WhatsApp">Preguntar<span aria-hidden="true">→</span></a></div></li>
-      <li class="row"><span class="n" aria-hidden="true">iii</span><h3>Durezas y callos</h3><div class="z"><p class="d">Pies suaves y sin molestias al andar.</p><a href="https://wa.me/34673785523?text=Hola%2C%20quer%C3%ADa%20pedir%20cita%20para%20durezas%20y%20callos" target="_blank" rel="noopener" aria-label="Preguntar por durezas y callos en WhatsApp">Preguntar<span aria-hidden="true">→</span></a></div></li>
+      <li class="row"><span class="n" aria-hidden="true">ii</span><h3>Uñas encarnadas</h3><div class="z"><p class="d">Valoramos tu caso y te explicamos el tratamiento.</p><a href="https://wa.me/34673785523?text=Hola%2C%20quer%C3%ADa%20pedir%20cita%20para%20u%C3%B1as%20encarnadas" target="_blank" rel="noopener" aria-label="Preguntar por uñas encarnadas en WhatsApp">Preguntar<span aria-hidden="true">→</span></a></div></li>
+      <li class="row"><span class="n" aria-hidden="true">iii</span><h3>Durezas y callos</h3><div class="z"><p class="d">Tratamiento y cuidado de la piel del pie.</p><a href="https://wa.me/34673785523?text=Hola%2C%20quer%C3%ADa%20pedir%20cita%20para%20durezas%20y%20callos" target="_blank" rel="noopener" aria-label="Preguntar por durezas y callos en WhatsApp">Preguntar<span aria-hidden="true">→</span></a></div></li>
       <li class="row"><span class="n" aria-hidden="true">iv</span><h3>Estudio de la pisada</h3><div class="z"><p class="d">Vemos cómo pisas para saber qué necesitas.</p><a href="https://wa.me/34673785523?text=Hola%2C%20quer%C3%ADa%20pedir%20cita%20para%20estudio%20de%20la%20pisada" target="_blank" rel="noopener" aria-label="Preguntar por estudio de la pisada en WhatsApp">Preguntar<span aria-hidden="true">→</span></a></div></li>
       <li class="row"><span class="n" aria-hidden="true">v</span><h3>Plantillas a medida</h3><div class="z"><p class="d">Hechas para tu pie y tu forma de caminar.</p><a href="https://wa.me/34673785523?text=Hola%2C%20quer%C3%ADa%20pedir%20cita%20para%20plantillas%20a%20medida" target="_blank" rel="noopener" aria-label="Preguntar por plantillas a medida en WhatsApp">Preguntar<span aria-hidden="true">→</span></a></div></li>
     </ul>
@@ -360,11 +362,11 @@ h1 .b{font-size:min(calc((100vw - 2*var(--m))/7.05),64px);line-height:1;letter-s
     <p class="tag"><i>II</i> — Opiniones reales en Google · 5,0</p>
     <h2><span>Lo que</span> <span><em>dicen</em></span></h2>
     <div class="voces">
-      <figure class="voz top"><blockquote>Haciendo el camino de Santiago me atendió sin cita, me dio unos consejos y no me cobró. No tengo palabras para  calificar esta atención.  Gracias</blockquote><figcaption>FERNANDO MANUEL CONDE TABOA...</figcaption></figure>
+      <figure class="voz top"><blockquote>Desde luego, una profesional intachable, honesta y que merece que le vaya muy bien en su profesión […] No dudéis en solicitar sus servicios, pues serán los mejores, sin duda.</blockquote><figcaption>Beltrán</figcaption></figure>
       <figure class="voz ven"><blockquote>Es un lugar donde te atienden fantástico me encanta</blockquote><figcaption>Venancio Fernandez gonzalez</figcaption></figure>
-      <figure class="voz bel"><blockquote>Acudí para preguntar por una posible fascitis plantar y, con la mayor ética profesional que he visto en mucho tiempo, Raquel me explicó cómo identificar la lesión, las posibles causas y cómo suavizar los dolores. Al querer hacer el tratamiento, fue muy honesta diciendo que es conveniente vivir cerca para poder hacer un seguimiento de plantillas personalizadas, por lo que de no vivir allí, era mejor hacerlo en mi lugar de residencia. Desde luego, una profesional intachable, honesta y que merece que le vaya muy bien en su profesión, porque pocas personas he visto así en la consulta privada. No dudéis en solicitar sus servicios, pues serán los mejores, sin duda.</blockquote><figcaption>Beltrán</figcaption></figure>
       <figure class="voz gal"><blockquote>Muy bien todo, sin apenas dolor y precio muy asequible.
 Solución eficaz.</blockquote><figcaption>Galiss04</figcaption></figure>
+      <figure class="voz fer"><blockquote>Haciendo el camino de Santiago me atendió sin cita, me dio unos consejos y no me cobró. No tengo palabras para  calificar esta atención.  Gracias</blockquote><figcaption>FERNANDO MANUEL CONDE TABOA...</figcaption></figure>
     </div>
   </div>
 </section>
@@ -410,6 +412,7 @@ Solución eficaz.</blockquote><figcaption>Galiss04</figcaption></figure>
     <p>Clínica del Pie Raquel Carril · Tapia de Casariego</p>
     <p>© 2026</p>
     <a href="https://baxia.es" target="_blank" rel="noopener">Diseño web por Baxia Agency</a>
+    <p class="demo">Demo de diseño, no es la web oficial</p>
   </div></div>
 </footer>
 
@@ -480,7 +483,6 @@ Solución eficaz.</blockquote><figcaption>Galiss04</figcaption></figure>
       gsap.matchMedia().add('(prefers-reduced-motion: no-preference)',function(){
         var baja={trigger:'.hero',start:'top top',end:'bottom top',scrub:.5};
         gsap.to('.sol',{y:function(){return -innerHeight*.2},ease:'none',scrollTrigger:baja});
-        gsap.to('.hunde',{y:function(){return innerHeight*.42},ease:'none',scrollTrigger:baja});
         gsap.fromTo('.via i',{x:0},{x:function(){return innerWidth},ease:'none',scrollTrigger:{start:0,end:'max',scrub:.3,invalidateOnRefresh:true}});
         gsap.fromTo('.playa img',{scale:1.22},{scale:1,ease:'none',scrollTrigger:{trigger:'.serv',start:'top bottom',end:'top top-=60%',scrub:true}});
         gsap.from('.playa h2 span',{y:90,opacity:0,duration:1.2,stagger:.12,ease:'power3.out',clearProps:'all',scrollTrigger:{trigger:'.playa',start:'top 45%',once:true}});
